@@ -5,10 +5,19 @@ artifacts:
   agentic-access/google-campaign-manager-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/google-campaign-manager-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/google-campaign-manager-authentication.yml:
     method: searched
     evidence: declared in the artifact
   capabilities/google-campaign-manager-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   changelog/google-campaign-manager-changelog.yml:
@@ -50,12 +59,22 @@ artifacts:
   conventions/google-campaign-manager-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/google-campaign-manager-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/google-campaign-manager-data-model.yml:
     method: derived
     evidence: declared in the artifact
+  discovery/dfareporting-v5.json:
+    method: harvested
+    evidence: byte-identical to https://dfareporting.googleapis.com/$discovery/rest?version=v5 (sha256
+      715129304b09, fetched 2026-11-12T01:32:08+00:00)
   discovery/google-campaign-manager-dfareporting-v5-discovery.json:
     method: unknown
     evidence: no authorship recorded
+  eligibility/google-campaign-manager-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   errors/google-campaign-manager-problem-types.yml:
     method: derived
     evidence: declared in the artifact
@@ -269,6 +288,33 @@ artifacts:
   json-ld/google-campaign-manager-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-account-active-ad-summary-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-account-permission-group-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-account-permission-groups-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-account-permission-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-account-permissions-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-account-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-account-user-profile-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-account-user-profiles-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-accounts-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-activities-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -281,19 +327,70 @@ artifacts:
   json-schema/google-campaign-manager-ads-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-advertiser-group-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-advertiser-groups-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-advertiser-invoices-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-advertiser-landing-pages-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-advertiser-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-advertisers-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-audience-segment-group-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-audience-segment-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-billing-assignment-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-billing-assignments-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-billing-profile-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-billing-profiles-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-billing-rates-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-browser-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-browsers-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-campaign-creative-association-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-campaign-creative-associations-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-campaign-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-campaigns-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-change-log-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-change-logs-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-cities-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-city-schema.json:
@@ -308,19 +405,70 @@ artifacts:
   json-schema/google-campaign-manager-connection-type-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-connection-types-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-content-categories-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-content-category-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-conversion-domain-override-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-conversions-batch-insert-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-conversions-batch-insert-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-conversions-batch-update-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-conversions-batch-update-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-countries-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-country-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-creative-asset-metadata-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-creative-assignment-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-creative-field-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-creative-field-value-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-creative-field-values-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-creative-fields-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-creative-group-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-creative-groups-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-creative-optimization-configuration-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-creative-rotation-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-creative-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-creatives-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-custom-rich-media-events-schema.json:
@@ -338,7 +486,40 @@ artifacts:
   json-schema/google-campaign-manager-delivery-schedule-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-dfareporting-studio-creative-assets-insert-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-dimension-value-list-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-dimension-value-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-dimension-value-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-directory-site-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-directory-sites-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-dynamic-feed-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-dynamic-feeds-insert-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-dynamic-profile-generate-code-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-dynamic-profile-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-dynamic-targeting-key-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-dynamic-targeting-keys-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-error-schema.json:
@@ -347,13 +528,49 @@ artifacts:
   json-schema/google-campaign-manager-event-tag-override-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-event-tag-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-event-tags-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-file-list-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-file-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-floodlight-activities-generate-tag-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-floodlight-activities-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-floodlight-activity-group-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-floodlight-activity-groups-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-floodlight-activity-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-floodlight-configuration-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-floodlight-configurations-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-frequency-cap-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-geo-targeting-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-landing-page-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-languages-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-last-modified-info-schema.json:
@@ -371,7 +588,19 @@ artifacts:
   json-schema/google-campaign-manager-metro-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-metros-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-mobile-app-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-mobile-apps-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-mobile-carrier-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-mobile-carriers-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-operating-system-schema.json:
@@ -380,13 +609,31 @@ artifacts:
   json-schema/google-campaign-manager-operating-system-version-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-operating-system-versions-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-operating-systems-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-optimization-activity-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-placement-assignment-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-placement-group-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-placement-groups-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-placement-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-placement-strategies-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-placement-strategy-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-placement-tag-schema.json:
@@ -401,7 +648,16 @@ artifacts:
   json-schema/google-campaign-manager-platform-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-platform-type-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-platform-types-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-postal-code-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-postal-codes-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-pricing-schedule-pricing-period-schema.json:
@@ -416,6 +672,18 @@ artifacts:
   json-schema/google-campaign-manager-region-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-regions-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-remarketing-list-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-remarketing-list-share-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-remarketing-lists-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-report-criteria-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -423,6 +691,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-report-cross-media-reach-criteria-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-report-data-query-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-report-data-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-report-delivery-schema.json:
@@ -446,16 +720,85 @@ artifacts:
   json-schema/google-campaign-manager-reports-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-site-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-sites-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-size-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-sizes-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-sorted-dimension-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-studio-creative-assets-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-studio-creative-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-subaccount-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-subaccounts-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-tag-setting-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-campaign-manager-targetable-remarketing-list-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-targetable-remarketing-lists-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-targeting-template-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-targeting-templates-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-campaign-manager-technology-targeting-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-tv-campaign-detail-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-tv-campaign-summaries-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-user-profile-list-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-user-profile-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-user-role-permission-group-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-user-role-permission-groups-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-user-role-permission-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-user-role-permissions-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-user-role-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-user-roles-list-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-video-format-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-campaign-manager-video-formats-list-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-campaign-manager-video-settings-schema.json:
@@ -656,7 +999,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -722,6 +1065,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/google-campaign-manager-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -734,20 +1080,401 @@ artifacts:
   mcp/google-campaign-manager-mcp.yml:
     method: derived
     evidence: declared in the artifact
-  openapi/_original/google-campaign-manager-openapi.yml:
+  openapi/_original/google-campaign-manager-account-active-ad-summaries-api-openapi.yml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
       to the provider's source is unverified
+  openapi/_original/google-campaign-manager-account-permission-groups-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-account-permissions-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-account-user-profiles-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-advertiser-groups-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-advertiser-invoices-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-advertiser-landing-pages-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-billing-assignments-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-billing-profiles-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-billing-rates-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-campaign-creative-associations-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-change-logs-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-connection-types-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-content-categories-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-creative-assets-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-creative-field-values-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-creative-fields-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-creative-groups-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-dimension-values-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-directory-sites-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-dynamic-feeds-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-dynamic-profiles-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-dynamic-targeting-keys-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-event-tags-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-floodlight-activities-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-floodlight-activity-groups-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-floodlight-configurations-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-mobile-apps-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-mobile-carriers-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-operating-system-versions-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-operating-systems-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-placement-groups-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-placement-strategies-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-platform-types-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-postal-codes-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-remarketing-list-shares-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-remarketing-lists-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-report-data-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-studio-creative-assets-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-studio-creatives-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-targetable-remarketing-lists-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-targeting-templates-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-tv-campaign-details-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-tv-campaign-summaries-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-user-profiles-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-user-role-permission-groups-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-user-role-permissions-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-user-roles-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/google-campaign-manager-video-formats-api-openapi.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/google-campaign-manager-accountactiveadsummaries-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-accountpermissiongroups-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-accountpermissions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-accounts-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-accountuserprofiles-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/google-campaign-manager-ads-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-advertisergroups-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-advertiserinvoices-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-advertiserlandingpages-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-advertisers-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-billing-profiles-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-billingassignments-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-billingrates-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-browsers-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-campaigncreativeassociations-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/google-campaign-manager-campaigns-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-changelogs-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-cities-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-connectiontypes-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-contentcategories-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-conversions-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-countries-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-creativeassets-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-creativefields-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-creativefieldvalues-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-creativegroups-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-creatives-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-dimensionvalues-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-directorysites-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-dynamicfeeds-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-dynamicprofiles-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-dynamictargetingkeys-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-eventtags-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-files-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-floodlightactivities-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-floodlightactivitygroups-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-floodlightconfigurations-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-languages-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-metros-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-mobile-apps-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-mobilecarriers-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-operatingsystems-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-operatingsystemversions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-placementgroups-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/google-campaign-manager-placements-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-placementstrategies-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-platformtypes-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-postalcodes-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-regions-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-remarketinglists-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-remarketinglistshares-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-reportdata-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/google-campaign-manager-reports-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-sites-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-sizes-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-studiocreativeassets-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-studiocreatives-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-subaccounts-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/google-campaign-manager-targetableremarketinglists-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-targetingtemplates-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-tvcampaigndetails-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-tvcampaignsummaries-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-user-profiles-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-userrolepermissiongroups-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-userrolepermissions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-userroles-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/google-campaign-manager-videoformats-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   overlays/google-campaign-manager-ads-api-overlay.yaml:
@@ -782,6 +1509,9 @@ artifacts:
     evidence: declared in the artifact
   plans/google-campaign-manager-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  privacy/google-campaign-manager-privacy-policy.yml:
+    method: harvested
     evidence: declared in the artifact
   rate-limits/google-campaign-manager-rate-limits.yml:
     method: searched
@@ -821,6 +1551,9 @@ artifacts:
     evidence: declared in the artifact
   sla/google-campaign-manager-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/google-campaign-manager-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vendors/google-campaign-manager-vendors.yml:
     method: unknown

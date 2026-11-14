@@ -1,0 +1,1546 @@
+aid: google-campaign-manager
+name: Google Campaign Manager
+description: Campaign Manager 360 is Google's ad-serving, trafficking and measurement platform for advertisers and agencies. Its API — service
+  name dfareporting — lets developers programmatically manage advertisers, campaigns, ads, creatives, placements, floodlight conversion tags and
+  remarketing lists, generate publisher ad tags, and define, run and download standard, reach, path-to-conversion, floodlight and cross-media
+  reach reports. Access is OAuth 2.0 only and every path is scoped to a Campaign Manager 360 user profile. The current version is v5; v4 has been
+  fully sunset. Google publishes a Discovery Document rather than an OpenAPI, plus Data Transfer v2.0 for bulk event-level delivery to Cloud Storage.
+deliveryModel:
+  model: saas
+  license_evidence:
+    not_product:
+    - googleads/googleads-dfa-reporting-samples
+  open_source: unknown
+  commercial: true
+  callable_host: true
+  label: Hosted service · you call their endpoint
+  confidence: low
+  source:
+  - openapi
+  - pricing
+  - repository-not-product
+  generated: '2026-09-25'
+  method: derived
+accessModel:
+  pricing: contact-sales
+  onboarding: sales-assisted
+  trial: false
+  try_now: false
+  public: false
+  label: Contact sales · Campaign Manager 360 contract required
+  confidence: high
+  source:
+  - plans
+  - authentication
+  generated: '2026-08-13'
+  method: searched
+  note: Corrected 2026-08-13. Google publishes no plans or pricing for Campaign Manager 360; the product page offers only "Talk to Sales". The
+    prior freemium/self-serve classification came from a 2026-05-04 plans scaffold that has since been replaced with the searched finding.
+image: https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png
+url: https://developers.google.com/doubleclick-advertisers
+created: '2024-01-01'
+modified: '2026-08-13'
+specificationVersion: '0.23'
+type: Index
+tags:
+- Advertising
+- Analytics
+- Campaign Management
+- Digital Marketing
+- Reporting
+- Ad Serving
+- Ad Trafficking
+- Attribution
+- Conversion Tracking
+- Marketing
+- Media Buying
+- Google Marketing Platform
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+  url: https://apievangelist.com/
+common:
+- type: Spectral
+  url: rules/google-campaign-manager-spectral-rules.yml
+- type: Spectral
+  url: rules/google-campaign-manager-rules.yml
+- type: Spectral
+  url: rules/google-campaign-manager-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/google-campaign-manager-vocabulary.yml
+- type: Hosts
+  url: hosts/google-campaign-manager-hosts.yml
+- type: IntegrationEdges
+  url: integrations/google-campaign-manager-integration-edges.yml
+- type: PostmanWorkspace
+  url: https://www.postman.com/kinlaneapi/google-campaign-manager/overview
+- type: Website
+  url: https://www.google.com/
+- type: CapabilityMap
+  url: capabilities/google-campaign-manager-capability-edges.yml
+  name: Google Campaign Manager Business Capability Map
+- type: AgenticAccess
+  url: agentic-access/google-campaign-manager-agentic-access.yml
+- type: VulnerabilityDisclosure
+  url: security/google-campaign-manager-vulnerability-disclosure.yml
+- type: DomainSecurity
+  url: security/google-campaign-manager-domain-security.yml
+- type: Authentication
+  url: authentication/google-campaign-manager-authentication.yml
+- type: OAuthScopes
+  url: scopes/google-campaign-manager-scopes.yml
+- type: Discovery
+  url: discovery/google-campaign-manager-dfareporting-v5-discovery.json
+- type: Packages
+  url: packages/google-campaign-manager-packages.yml
+- type: SDKs
+  url: packages/google-campaign-manager-packages.yml
+- type: WellKnown
+  url: well-known/google-campaign-manager-well-known.yml
+- type: SecurityTxt
+  url: well-known/google-campaign-manager-security.txt
+- type: Security
+  url: security/google-campaign-manager-vulnerability-disclosure.yml
+- type: X-MCPServerCandidate
+  url: mcp/google-campaign-manager-mcp.yml
+  note: 'Renamed from MCPServer 2026-09-03 (roadmap#247): the manifest self-describes as status: candidate — a tool list derived from the published
+    API contracts, not an existing server. The scorer already read the manifest and reported mcp_server correctly; the MCPServer type was crediting
+    the artifact-type surfaces with a server that does not exist.'
+- type: LLMsTxt
+  url: llms/google-campaign-manager-llms.txt
+- type: Conformance
+  url: conformance/google-campaign-manager-conformance.yml
+- type: ErrorCatalog
+  url: errors/google-campaign-manager-problem-types.yml
+- type: Lifecycle
+  url: lifecycle/google-campaign-manager-lifecycle.yml
+- type: Deprecation
+  url: lifecycle/google-campaign-manager-lifecycle.yml
+- type: Conventions
+  url: conventions/google-campaign-manager-conventions.yml
+- type: ChangeLog
+  url: changelog/google-campaign-manager-changelog.yml
+- type: DataModel
+  url: data-model/google-campaign-manager-data-model.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: Plans
+  url: plans/google-campaign-manager-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/google-campaign-manager-rate-limits.yml
+- type: FinOps
+  url: finops/google-campaign-manager-finops.yml
+- type: SpectralRules
+  url: rules/google-campaign-manager-jsonschema-spectral-rules.yml
+- type: PostmanCollection
+  url: collections/google-campaign-manager.postman_collection.json
+- type: OpenCollection
+  url: collections/google-campaign-manager.opencollection.json
+- type: DeveloperPortal
+  url: https://developers.google.com/doubleclick-advertisers
+- type: Documentation
+  url: https://developers.google.com/doubleclick-advertisers
+- type: APIReference
+  url: https://developers.google.com/doubleclick-advertisers/rest
+- type: GettingStarted
+  url: https://developers.google.com/doubleclick-advertisers/getting_started
+- type: Support
+  url: https://developers.google.com/doubleclick-advertisers/get-support
+- type: HelpCenter
+  url: https://support.google.com/campaignmanager
+- type: Forum
+  url: https://groups.google.com/g/dfa-api
+- type: ReleaseNotes
+  url: https://developers.google.com/doubleclick-advertisers/rel_notes
+- type: GitHubOrganization
+  url: https://github.com/googleads
+- type: Pricing
+  url: https://marketingplatform.google.com/about/campaign-manager-360/
+- type: SignUp
+  url: https://marketingplatform.google.com/about/campaign-manager-360/
+- type: Console
+  url: https://console.cloud.google.com/apis/library/dfareporting.googleapis.com
+- type: Portal
+  url: https://developers.google.com/
+- type: Authentication
+  url: https://developers.google.com/identity/protocols/oauth2
+- type: Blog
+  url: https://blog.google/products/marketingplatform/
+- type: StatusPage
+  url: https://status.cloud.google.com/
+- type: PrivacyPolicy
+  url: https://policies.google.com/privacy
+- type: TermsOfService
+  url: https://policies.google.com/terms
+- type: GitHubRepository
+  url: https://github.com/googleads/googleads-dfa-reporting-samples
+- type: JSONLD
+  url: json-ld/google-campaign-manager-context.jsonld
+- type: SpectralRules
+  url: rules/google-campaign-manager-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/google-campaign-manager-vocabulary.yaml
+- type: Features
+  data:
+  - name: Campaign Lifecycle Management
+    description: Create, update, and manage advertising campaigns from inception through completion with full programmatic control.
+  - name: Ad Trafficking
+    description: Automate the placement and scheduling of ads across publisher sites with targeting and delivery rules.
+  - name: Multi-Format Reporting
+    description: Generate standard, reach, path-to-conversion, cross-dimension, floodlight, and cross-media reach reports.
+  - name: Placement Tag Generation
+    description: Automatically generate ad tags for publishers to install on their pages.
+  - name: Audience Targeting
+    description: Configure geo-targeting, technology targeting, day-part targeting, and audience segment rules.
+  - name: Floodlight Conversion Tracking
+    description: Track and attribute conversions using Floodlight tags for cross-channel measurement.
+- type: UseCases
+  data:
+  - name: Programmatic Campaign Setup
+    description: Automate the creation and configuration of advertising campaigns, ads, and placements across publisher inventory.
+  - name: Performance Reporting
+    description: Generate and schedule reports to analyze campaign performance, reach, and conversion data.
+  - name: Cross-Channel Attribution
+    description: Use path-to-conversion and cross-media reach reports to understand multi-channel advertising impact.
+  - name: Ad Operations Automation
+    description: Streamline trafficking workflows including placement creation, tag generation, and creative assignment.
+- type: Integrations
+  data:
+  - name: Google Analytics
+    description: Combine Campaign Manager 360 data with Google Analytics for unified web analytics and attribution.
+  - name: Google Ads
+    description: Coordinate campaign management between Campaign Manager 360 and Google Ads platforms.
+  - name: Display & Video 360
+    description: Integrate with DV360 for programmatic buying and campaign execution.
+  - name: Google Cloud Storage
+    description: Export raw event-level data via Data Transfer for advanced analysis in BigQuery or other tools.
+  - name: Google Apps Script
+    description: Automate Campaign Manager operations using Google Apps Script advanced service.
+- type: UsageTerms
+  url: terms/google-campaign-manager-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/google-campaign-manager-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/google-campaign-manager-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/google-campaign-manager-ai-preferences.yml
+- type: DataLicense
+  url: data-license/google-campaign-manager-data-license.yml
+apis:
+- name: Campaign Manager 360 Data Transfer v2.0
+  description: >-
+    Data Transfer v2.0 provides raw, event-level reporting data from Campaign Manager 360 beyond what
+    is available through standard reporting. Data is delivered to Google Cloud Storage as CSV files for
+    advanced analysis and data warehousing use cases.
+  image: https://www.gstatic.com/images/branding/product/2x/googleg_48dp.png
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  tags:
+  - Analytics
+  - Cloud Storage
+  - CSV
+  - Data Transfer
+  - Raw Data
+  - Reporting
+  properties:
+  - type: Documentation
+    url: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  - type: GettingStarted
+    url: https://developers.google.com/doubleclick-advertisers/dtv2/getting-started
+  - type: FAQ
+    url: https://developers.google.com/doubleclick-advertisers/dtv2/reference/faq
+  - type: ReleaseNotes
+    url: https://developers.google.com/doubleclick-advertisers/dtv2/reference/release-notes
+  - type: Support
+    url: https://developers.google.com/doubleclick-advertisers/dtv2/get-support
+  aid: google-campaign-manager:campaign-manager-360-data-transfer-v2-0
+- aid: google-campaign-manager:google-campaign-manager-ads-api
+  name: Google Campaign Manager Ads API
+  description: >-
+    Manage ad configurations within campaigns. Ads define the creative content, delivery schedules, targeting
+    rules, and placement assignments that determine how and where advertising is served to users.
+  humanURL: https://developers.google.com/doubleclick-advertisers
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Ads
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-ads-api-openapi.yml
+  - type: Overlay
+    url: overlays/google-campaign-manager-ads-api-overlay.yaml
+  - type: Discovery
+    url: discovery/google-campaign-manager-dfareporting-v5-discovery.json
+  - type: Documentation
+    url: https://developers.google.com/doubleclick-advertisers/v4
+  - type: Documentation
+    url: https://developers.google.com/doubleclick-advertisers/rest
+  - type: Authentication
+    url: https://developers.google.com/doubleclick-advertisers/authorizing
+  - type: Pricing
+    url: https://marketingplatform.google.com/about/campaign-manager-360/
+  - type: GettingStarted
+    url: https://developers.google.com/doubleclick-advertisers/getting_started
+  - type: Support
+    url: https://support.google.com/campaignmanager
+  - type: Console
+    url: https://console.cloud.google.com/apis/library/dfareporting.googleapis.com
+  - type: TermsOfService
+    url: https://developers.google.com/terms
+  - type: RateLimits
+    url: https://developers.google.com/doubleclick-advertisers/quotas
+  - type: ReleaseNotes
+    url: https://developers.google.com/doubleclick-advertisers/rel_notes
+  - type: SDKs
+    url: https://developers.google.com/doubleclick-advertisers/libraries
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-ad-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-size-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dimension-value-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-last-modified-info-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-event-tag-override-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-click-through-url-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-placement-assignment-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-rotation-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-assignment-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-delivery-schedule-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-frequency-cap-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-geo-targeting-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-country-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-region-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-city-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-metro-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-postal-code-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-technology-targeting-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-browser-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-platform-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-operating-system-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-operating-system-version-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-mobile-carrier-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-connection-type-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-day-part-targeting-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-ads-list-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-error-schema.json
+  - type: JSONLD
+    url: json-ld/google-campaign-manager-context.jsonld
+- aid: google-campaign-manager:google-campaign-manager-campaigns-api
+  name: Google Campaign Manager Campaigns API
+  description: >-
+    Manage advertising campaigns. Campaigns serve as top-level organizational containers that group ads,
+    placements, and creatives under a single advertiser with shared start and end dates, budgets, and
+    targeting configurations.
+  humanURL: https://developers.google.com/doubleclick-advertisers
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaigns
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-campaigns-api-openapi.yml
+  - type: Overlay
+    url: overlays/google-campaign-manager-campaigns-api-overlay.yaml
+  - type: Discovery
+    url: discovery/google-campaign-manager-dfareporting-v5-discovery.json
+  - type: Documentation
+    url: https://developers.google.com/doubleclick-advertisers/v4
+  - type: Documentation
+    url: https://developers.google.com/doubleclick-advertisers/rest
+  - type: Authentication
+    url: https://developers.google.com/doubleclick-advertisers/authorizing
+  - type: Pricing
+    url: https://marketingplatform.google.com/about/campaign-manager-360/
+  - type: GettingStarted
+    url: https://developers.google.com/doubleclick-advertisers/getting_started
+  - type: Support
+    url: https://support.google.com/campaignmanager
+  - type: Console
+    url: https://console.cloud.google.com/apis/library/dfareporting.googleapis.com
+  - type: TermsOfService
+    url: https://developers.google.com/terms
+  - type: RateLimits
+    url: https://developers.google.com/doubleclick-advertisers/quotas
+  - type: ReleaseNotes
+    url: https://developers.google.com/doubleclick-advertisers/rel_notes
+  - type: SDKs
+    url: https://developers.google.com/doubleclick-advertisers/libraries
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-campaign-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dimension-value-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-last-modified-info-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-audience-segment-group-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-audience-segment-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-event-tag-override-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-click-through-url-suffix-properties-schema.json
+  - type: JSONSchema
+    url: >-
+      json-schema/google-campaign-manager-default-click-through-event-tag-properties-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-optimization-configuration-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-optimization-activity-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-ad-blocking-configuration-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-measurement-partner-link-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-campaigns-list-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-error-schema.json
+  - type: JSONLD
+    url: json-ld/google-campaign-manager-context.jsonld
+- aid: google-campaign-manager:google-campaign-manager-placements-api
+  name: Google Campaign Manager Placements API
+  description: >-
+    Manage placements representing ad inventory on publisher sites. Placements define the size, format,
+    pricing, and site location where ads can be served, and generate the ad tags that publishers install
+    on their pages.
+  humanURL: https://developers.google.com/doubleclick-advertisers
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Placements
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-placements-api-openapi.yml
+  - type: Overlay
+    url: overlays/google-campaign-manager-placements-api-overlay.yaml
+  - type: Discovery
+    url: discovery/google-campaign-manager-dfareporting-v5-discovery.json
+  - type: Documentation
+    url: https://developers.google.com/doubleclick-advertisers/v4
+  - type: Documentation
+    url: https://developers.google.com/doubleclick-advertisers/rest
+  - type: Authentication
+    url: https://developers.google.com/doubleclick-advertisers/authorizing
+  - type: Pricing
+    url: https://marketingplatform.google.com/about/campaign-manager-360/
+  - type: GettingStarted
+    url: https://developers.google.com/doubleclick-advertisers/getting_started
+  - type: Support
+    url: https://support.google.com/campaignmanager
+  - type: Console
+    url: https://console.cloud.google.com/apis/library/dfareporting.googleapis.com
+  - type: TermsOfService
+    url: https://developers.google.com/terms
+  - type: RateLimits
+    url: https://developers.google.com/doubleclick-advertisers/quotas
+  - type: ReleaseNotes
+    url: https://developers.google.com/doubleclick-advertisers/rel_notes
+  - type: SDKs
+    url: https://developers.google.com/doubleclick-advertisers/libraries
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-placement-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-size-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dimension-value-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-last-modified-info-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-measurement-partner-wrapping-data-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-conversion-domain-override-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-pricing-schedule-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-pricing-schedule-pricing-period-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-video-settings-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-lookback-configuration-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-tag-setting-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-placement-tag-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-placements-list-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-placements-generate-tags-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-error-schema.json
+  - type: JSONLD
+    url: json-ld/google-campaign-manager-context.jsonld
+- aid: google-campaign-manager:google-campaign-manager-reports-api
+  name: Google Campaign Manager Reports API
+  description: >-
+    Create, configure, and run reports to analyze campaign performance. Reports support multiple types
+    including standard, reach, path to conversion, cross-dimension reach, floodlight, and cross-media
+    reach, with configurable dimensions, metrics, and date ranges.
+  humanURL: https://developers.google.com/doubleclick-advertisers
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Reports
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-reports-api-openapi.yml
+  - type: Overlay
+    url: overlays/google-campaign-manager-reports-api-overlay.yaml
+  - type: Discovery
+    url: discovery/google-campaign-manager-dfareporting-v5-discovery.json
+  - type: Documentation
+    url: https://developers.google.com/doubleclick-advertisers/v4
+  - type: Documentation
+    url: https://developers.google.com/doubleclick-advertisers/rest
+  - type: Authentication
+    url: https://developers.google.com/doubleclick-advertisers/authorizing
+  - type: Pricing
+    url: https://marketingplatform.google.com/about/campaign-manager-360/
+  - type: GettingStarted
+    url: https://developers.google.com/doubleclick-advertisers/getting_started
+  - type: Support
+    url: https://support.google.com/campaignmanager
+  - type: Console
+    url: https://console.cloud.google.com/apis/library/dfareporting.googleapis.com
+  - type: TermsOfService
+    url: https://developers.google.com/terms
+  - type: RateLimits
+    url: https://developers.google.com/doubleclick-advertisers/quotas
+  - type: ReleaseNotes
+    url: https://developers.google.com/doubleclick-advertisers/rel_notes
+  - type: SDKs
+    url: https://developers.google.com/doubleclick-advertisers/libraries
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-criteria-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-reach-criteria-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-path-to-conversion-criteria-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-cross-dimension-reach-criteria-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-floodlight-criteria-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-cross-media-reach-criteria-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-schedule-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-delivery-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-recipient-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-file-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-date-range-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-sorted-dimension-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-activities-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-custom-rich-media-events-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dimension-value-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-reports-list-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-error-schema.json
+  - type: JSONLD
+    url: json-ld/google-campaign-manager-context.jsonld
+- aid: google-campaign-manager:google-campaign-manager-accounts-api
+  name: Google Campaign Manager Campaign Manager Accounts API
+  description: >-
+    The Campaign Manager Accounts API from Google Campaign Manager — 2 operation(s) for campaign manager
+    accounts.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Accounts
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-accounts-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-account-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-accounts-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-advertisers-api
+  name: Google Campaign Manager Campaign Manager Advertisers API
+  description: >-
+    The Campaign Manager Advertisers API from Google Campaign Manager — 2 operation(s) for campaign manager
+    advertisers.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Advertisers
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-advertisers-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-advertiser-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-advertisers-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-browsers-api
+  name: Google Campaign Manager Campaign Manager Browsers API
+  description: >-
+    The Campaign Manager Browsers API from Google Campaign Manager — 1 operation(s) for campaign manager
+    browsers.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Browsers
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-browsers-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-browsers-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-cities-api
+  name: Google Campaign Manager Campaign Manager Cities API
+  description: >-
+    The Campaign Manager Cities API from Google Campaign Manager — 1 operation(s) for campaign manager
+    cities.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Cities
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-cities-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-cities-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-conversions-api
+  name: Google Campaign Manager Campaign Manager Conversions API
+  description: >-
+    The Campaign Manager Conversions API from Google Campaign Manager — 2 operation(s) for campaign manager
+    conversions.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Conversions
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-conversions-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-conversions-batch-insert-request-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-conversions-batch-insert-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-conversions-batch-update-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-conversions-batch-update-request-schema.json
+- aid: google-campaign-manager:google-campaign-manager-countries-api
+  name: Google Campaign Manager Campaign Manager Countries API
+  description: >-
+    The Campaign Manager Countries API from Google Campaign Manager — 2 operation(s) for campaign manager
+    countries.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Countries
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-countries-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-country-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-countries-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-creatives-api
+  name: Google Campaign Manager Campaign Manager Creatives API
+  description: >-
+    The Campaign Manager Creatives API from Google Campaign Manager — 2 operation(s) for campaign manager
+    creatives.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Creatives
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-creatives-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creatives-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-files-api
+  name: Google Campaign Manager Campaign Manager Files API
+  description: >-
+    The Campaign Manager Files API from Google Campaign Manager — 2 operation(s) for campaign manager
+    files.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Files
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-files-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-file-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-file-list-schema.json
+- aid: google-campaign-manager:google-campaign-manager-languages-api
+  name: Google Campaign Manager Campaign Manager Languages API
+  description: >-
+    The Campaign Manager Languages API from Google Campaign Manager — 1 operation(s) for campaign manager
+    languages.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Languages
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-languages-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-languages-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-metros-api
+  name: Google Campaign Manager Campaign Manager Metros API
+  description: >-
+    The Campaign Manager Metros API from Google Campaign Manager — 1 operation(s) for campaign manager
+    metros.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Metros
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-metros-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-metros-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-regions-api
+  name: Google Campaign Manager Campaign Manager Regions API
+  description: >-
+    The Campaign Manager Regions API from Google Campaign Manager — 1 operation(s) for campaign manager
+    regions.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Regions
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-regions-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-regions-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-sites-api
+  name: Google Campaign Manager Campaign Manager Sites API
+  description: >-
+    The Campaign Manager Sites API from Google Campaign Manager — 2 operation(s) for campaign manager
+    sites.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Sites
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-sites-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-site-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-sites-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-sizes-api
+  name: Google Campaign Manager Campaign Manager Sizes API
+  description: >-
+    The Campaign Manager Sizes API from Google Campaign Manager — 2 operation(s) for campaign manager
+    sizes.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Sizes
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-sizes-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-size-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-sizes-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-subaccounts-api
+  name: Google Campaign Manager Campaign Manager Subaccounts API
+  description: >-
+    The Campaign Manager Subaccounts API from Google Campaign Manager — 2 operation(s) for campaign manager
+    subaccounts.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Campaign Manager Subaccounts
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-subaccounts-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-subaccount-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-subaccounts-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-accountactiveadsummaries-api
+  name: Google Campaign Manager Account Active Ad Summaries API
+  description: >-
+    The AccountActiveAdSummaries API from Google Campaign Manager — 1 operation(s) for accountactiveadsummaries.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - AccountActiveAdSummaries
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-accountactiveadsummaries-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-account-active-ad-summary-schema.json
+- aid: google-campaign-manager:google-campaign-manager-accountpermissiongroups-api
+  name: Google Campaign Manager Account Permission Groups API
+  description: >-
+    The AccountPermissionGroups API from Google Campaign Manager — 2 operation(s) for accountpermissiongroups.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Account Permission Groups
+  tags_raw:
+  - AccountPermissionGroups
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-accountpermissiongroups-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-account-permission-group-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-account-permission-groups-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-accountpermissions-api
+  name: Google Campaign Manager Account Permissions API
+  description: >-
+    The AccountPermissions API from Google Campaign Manager — 2 operation(s) for accountpermissions.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Accountpermissions
+  tags_raw:
+  - AccountPermissions
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-accountpermissions-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-account-permission-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-account-permissions-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-accountuserprofiles-api
+  name: Google Campaign Manager Account User Profiles API
+  description: >-
+    The AccountUserProfiles API from Google Campaign Manager — 2 operation(s) for accountuserprofiles.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - AccountUserProfiles
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-accountuserprofiles-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-account-user-profile-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-account-user-profiles-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-advertisergroups-api
+  name: Google Campaign Manager Advertiser Groups API
+  description: >-
+    The AdvertiserGroups API from Google Campaign Manager — 2 operation(s) for advertisergroups.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - AdvertiserGroups
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-advertisergroups-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-advertiser-group-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-advertiser-groups-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-advertiserinvoices-api
+  name: Google Campaign Manager Advertiser Invoices API
+  description: >-
+    The AdvertiserInvoices API from Google Campaign Manager — 1 operation(s) for advertiserinvoices.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - AdvertiserInvoices
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-advertiserinvoices-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-advertiser-invoices-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-advertiserlandingpages-api
+  name: Google Campaign Manager Advertiser Landing Pages API
+  description: >-
+    The AdvertiserLandingPages API from Google Campaign Manager — 2 operation(s) for advertiserlandingpages.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - AdvertiserLandingPages
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-advertiserlandingpages-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-landing-page-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-advertiser-landing-pages-list-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-mobile-app-schema.json
+- aid: google-campaign-manager:google-campaign-manager-billingassignments-api
+  name: Google Campaign Manager Billing Assignments API
+  description: >-
+    The BillingAssignments API from Google Campaign Manager — 1 operation(s) for billingassignments.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - BillingAssignments
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-billingassignments-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-billing-assignment-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-billing-assignments-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-billingrates-api
+  name: Google Campaign Manager Billing Rates API
+  description: The BillingRates API from Google Campaign Manager — 1 operation(s) for billingrates.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - BillingRates
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-billingrates-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-billing-rates-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-campaigncreativeassociations-api
+  name: Google Campaign Manager Campaign Creative Associations API
+  description: >-
+    The CampaignCreativeAssociations API from Google Campaign Manager — 1 operation(s) for campaigncreativeassociations.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - CampaignCreativeAssociations
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-campaigncreativeassociations-api-openapi.yml
+  - type: JSONSchema
+    url: >-
+      json-schema/google-campaign-manager-campaign-creative-associations-list-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-campaign-creative-association-schema.json
+- aid: google-campaign-manager:google-campaign-manager-changelogs-api
+  name: Google Campaign Manager Change Logs API
+  description: The ChangeLogs API from Google Campaign Manager — 2 operation(s) for changelogs.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Changelog
+  tags_raw:
+  - ChangeLogs
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-changelogs-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-change-log-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-change-logs-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-connectiontypes-api
+  name: Google Campaign Manager Connection Types API
+  description: >-
+    The ConnectionTypes API from Google Campaign Manager — 2 operation(s) for connectiontypes.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Connection Types
+  tags_raw:
+  - ConnectionTypes
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-connectiontypes-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-connection-type-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-connection-types-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-contentcategories-api
+  name: Google Campaign Manager Content Categories API
+  description: >-
+    The ContentCategories API from Google Campaign Manager — 2 operation(s) for contentcategories.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Content Categories
+  tags_raw:
+  - ContentCategories
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-contentcategories-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-content-category-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-content-categories-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-creativeassets-api
+  name: Google Campaign Manager Creative Assets API
+  description: The CreativeAssets API from Google Campaign Manager — 1 operation(s) for creativeassets.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Creative Assets
+  tags_raw:
+  - CreativeAssets
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-creativeassets-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-asset-metadata-schema.json
+- aid: google-campaign-manager:google-campaign-manager-creativefields-api
+  name: Google Campaign Manager Creative Fields API
+  description: The CreativeFields API from Google Campaign Manager — 2 operation(s) for creativefields.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - CreativeFields
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-creativefields-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-field-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-fields-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-creativefieldvalues-api
+  name: Google Campaign Manager Creative Field Values API
+  description: >-
+    The CreativeFieldValues API from Google Campaign Manager — 2 operation(s) for creativefieldvalues.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - CreativeFieldValues
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-creativefieldvalues-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-field-value-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-field-values-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-creativegroups-api
+  name: Google Campaign Manager Creative Groups API
+  description: The CreativeGroups API from Google Campaign Manager — 2 operation(s) for creativegroups.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - CreativeGroups
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-creativegroups-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-group-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-creative-groups-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-dimensionvalues-api
+  name: Google Campaign Manager Dimension Values API
+  description: >-
+    The DimensionValues API from Google Campaign Manager — 1 operation(s) for dimensionvalues.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Dimension Values
+  tags_raw:
+  - DimensionValues
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-dimensionvalues-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dimension-value-list-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dimension-value-request-schema.json
+- aid: google-campaign-manager:google-campaign-manager-directorysites-api
+  name: Google Campaign Manager Directory Sites API
+  description: The DirectorySites API from Google Campaign Manager — 2 operation(s) for directorysites.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Directory (Sites)
+  tags_raw:
+  - DirectorySites
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-directorysites-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-directory-site-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-directory-sites-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-dynamicfeeds-api
+  name: Google Campaign Manager Dynamic Feeds API
+  description: The DynamicFeeds API from Google Campaign Manager — 3 operation(s) for dynamicfeeds.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - DynamicFeeds
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-dynamicfeeds-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dynamic-feed-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dynamic-feeds-insert-request-schema.json
+- aid: google-campaign-manager:google-campaign-manager-dynamicprofiles-api
+  name: Google Campaign Manager Dynamic Profiles API
+  description: >-
+    The DynamicProfiles API from Google Campaign Manager — 4 operation(s) for dynamicprofiles.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - DynamicProfiles
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-dynamicprofiles-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dynamic-profile-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dynamic-profile-generate-code-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-dynamictargetingkeys-api
+  name: Google Campaign Manager Dynamic Targeting Keys API
+  description: >-
+    The DynamicTargetingKeys API from Google Campaign Manager — 2 operation(s) for dynamictargetingkeys.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - DynamicTargetingKeys
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-dynamictargetingkeys-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dynamic-targeting-key-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-dynamic-targeting-keys-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-eventtags-api
+  name: Google Campaign Manager Event Tags API
+  description: The EventTags API from Google Campaign Manager — 2 operation(s) for eventtags.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - EventTags
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-eventtags-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-event-tag-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-event-tags-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-floodlightactivities-api
+  name: Google Campaign Manager Floodlight Activities API
+  description: >-
+    The FloodlightActivities API from Google Campaign Manager — 3 operation(s) for floodlightactivities.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - FloodlightActivities
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-floodlightactivities-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-floodlight-activity-schema.json
+  - type: JSONSchema
+    url: >-
+      json-schema/google-campaign-manager-floodlight-activities-generate-tag-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-floodlight-activities-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-floodlightactivitygroups-api
+  name: Google Campaign Manager Floodlight Activity Groups API
+  description: >-
+    The FloodlightActivityGroups API from Google Campaign Manager — 2 operation(s) for floodlightactivitygroups.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - FloodlightActivityGroups
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-floodlightactivitygroups-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-floodlight-activity-group-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-floodlight-activity-groups-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-floodlightconfigurations-api
+  name: Google Campaign Manager Floodlight Configurations API
+  description: >-
+    The FloodlightConfigurations API from Google Campaign Manager — 2 operation(s) for floodlightconfigurations.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - FloodlightConfigurations
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-floodlightconfigurations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-floodlight-configuration-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-floodlight-configurations-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-mobilecarriers-api
+  name: Google Campaign Manager Mobile Carriers API
+  description: The MobileCarriers API from Google Campaign Manager — 2 operation(s) for mobilecarriers.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - MobileCarriers
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-mobilecarriers-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-mobile-carrier-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-mobile-carriers-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-operatingsystems-api
+  name: Google Campaign Manager Operating Systems API
+  description: >-
+    The OperatingSystems API from Google Campaign Manager — 2 operation(s) for operatingsystems.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Operating System
+  tags_raw:
+  - OperatingSystems
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-operatingsystems-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-operating-system-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-operating-systems-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-operatingsystemversions-api
+  name: Google Campaign Manager Operating System Versions API
+  description: >-
+    The OperatingSystemVersions API from Google Campaign Manager — 2 operation(s) for operatingsystemversions.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - OperatingSystemVersions
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-operatingsystemversions-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-operating-system-version-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-operating-system-versions-list-response-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-operating-system-schema.json
+- aid: google-campaign-manager:google-campaign-manager-placementgroups-api
+  name: Google Campaign Manager Placement Groups API
+  description: >-
+    The PlacementGroups API from Google Campaign Manager — 2 operation(s) for placementgroups.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Placement Groups
+  tags_raw:
+  - PlacementGroups
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-placementgroups-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-placement-group-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-placement-groups-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-placementstrategies-api
+  name: Google Campaign Manager Placement Strategies API
+  description: >-
+    The PlacementStrategies API from Google Campaign Manager — 2 operation(s) for placementstrategies.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - PlacementStrategies
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-placementstrategies-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-placement-strategy-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-placement-strategies-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-platformtypes-api
+  name: Google Campaign Manager Platform Types API
+  description: The PlatformTypes API from Google Campaign Manager — 2 operation(s) for platformtypes.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - PlatformTypes
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-platformtypes-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-platform-type-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-platform-types-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-postalcodes-api
+  name: Google Campaign Manager Postal Codes API
+  description: The PostalCodes API from Google Campaign Manager — 2 operation(s) for postalcodes.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Postal Codes
+  tags_raw:
+  - PostalCodes
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-postalcodes-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-postal-code-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-postal-codes-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-remarketinglists-api
+  name: Google Campaign Manager Remarketing Lists API
+  description: >-
+    The RemarketingLists API from Google Campaign Manager — 2 operation(s) for remarketinglists.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - RemarketingLists
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-remarketinglists-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-remarketing-list-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-remarketing-lists-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-remarketinglistshares-api
+  name: Google Campaign Manager Remarketing List Shares API
+  description: >-
+    The RemarketingListShares API from Google Campaign Manager — 2 operation(s) for remarketinglistshares.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - RemarketingListShares
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-remarketinglistshares-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-remarketing-list-share-schema.json
+- aid: google-campaign-manager:google-campaign-manager-reportdata-api
+  name: Google Campaign Manager Report Data API
+  description: The ReportData API from Google Campaign Manager — 1 operation(s) for reportdata.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - ReportData
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-reportdata-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-data-query-request-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-report-data-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-studiocreativeassets-api
+  name: Google Campaign Manager Studio Creative Assets API
+  description: >-
+    The StudioCreativeAssets API from Google Campaign Manager — 1 operation(s) for studiocreativeassets.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - StudioCreativeAssets
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-studiocreativeassets-api-openapi.yml
+  - type: JSONSchema
+    url: >-
+      json-schema/google-campaign-manager-dfareporting-studio-creative-assets-insert-request-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-studio-creative-assets-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-studiocreatives-api
+  name: Google Campaign Manager Studio Creatives API
+  description: >-
+    The StudioCreatives API from Google Campaign Manager — 3 operation(s) for studiocreatives.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - StudioCreatives
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-studiocreatives-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-studio-creative-schema.json
+- aid: google-campaign-manager:google-campaign-manager-targetableremarketinglists-api
+  name: Google Campaign Manager Targetable Remarketing Lists API
+  description: >-
+    The TargetableRemarketingLists API from Google Campaign Manager — 2 operation(s) for targetableremarketinglists.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - TargetableRemarketingLists
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-targetableremarketinglists-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-targetable-remarketing-list-schema.json
+  - type: JSONSchema
+    url: >-
+      json-schema/google-campaign-manager-targetable-remarketing-lists-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-targetingtemplates-api
+  name: Google Campaign Manager Targeting Templates API
+  description: >-
+    The TargetingTemplates API from Google Campaign Manager — 2 operation(s) for targetingtemplates.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - TargetingTemplates
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-targetingtemplates-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-connection-type-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-mobile-carrier-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-operating-system-version-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-operating-system-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-platform-type-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-postal-code-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-targeting-template-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-targeting-templates-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-tvcampaigndetails-api
+  name: Google Campaign Manager Tv Campaign Details API
+  description: >-
+    The TvCampaignDetails API from Google Campaign Manager — 1 operation(s) for tvcampaigndetails.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - TvCampaignDetails
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-tvcampaigndetails-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-tv-campaign-detail-schema.json
+- aid: google-campaign-manager:google-campaign-manager-tvcampaignsummaries-api
+  name: Google Campaign Manager Tv Campaign Summaries API
+  description: >-
+    The TvCampaignSummaries API from Google Campaign Manager — 1 operation(s) for tvcampaignsummaries.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - TvCampaignSummaries
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-tvcampaignsummaries-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-tv-campaign-summaries-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-userrolepermissiongroups-api
+  name: Google Campaign Manager User Role Permission Groups API
+  description: >-
+    The UserRolePermissionGroups API from Google Campaign Manager — 2 operation(s) for userrolepermissiongroups.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - UserRolePermissionGroups
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-userrolepermissiongroups-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-user-role-permission-group-schema.json
+  - type: JSONSchema
+    url: >-
+      json-schema/google-campaign-manager-user-role-permission-groups-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-userrolepermissions-api
+  name: Google Campaign Manager User Role Permissions API
+  description: >-
+    The UserRolePermissions API from Google Campaign Manager — 2 operation(s) for userrolepermissions.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - UserRolePermissions
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-userrolepermissions-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-user-role-permission-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-user-role-permissions-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-userroles-api
+  name: Google Campaign Manager User Roles API
+  description: The UserRoles API from Google Campaign Manager — 2 operation(s) for userroles.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - User Roles
+  tags_raw:
+  - UserRoles
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-userroles-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-user-role-permission-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-user-role-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-user-roles-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-videoformats-api
+  name: Google Campaign Manager Video Formats API
+  description: The VideoFormats API from Google Campaign Manager — 2 operation(s) for videoformats.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - VideoFormats
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-videoformats-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-video-format-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-video-formats-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-billing-profiles-api
+  name: Google Campaign Manager Billing Profiles API
+  description: >-
+    The Billing Profiles API from Google Campaign Manager — 2 operation(s) for billing profiles.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Billing Profiles
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-billing-profiles-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-billing-profile-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-billing-profiles-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-mobile-apps-api
+  name: Google Campaign Manager Mobile Apps API
+  description: The Mobile Apps API from Google Campaign Manager — 2 operation(s) for mobile apps.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - Mobile App
+  tags_raw:
+  - Mobile Apps
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-mobile-apps-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-mobile-app-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-mobile-apps-list-response-schema.json
+- aid: google-campaign-manager:google-campaign-manager-user-profiles-api
+  name: Google Campaign Manager User Profiles API
+  description: The User Profiles API from Google Campaign Manager — 2 operation(s) for user profiles.
+  humanURL: https://developers.google.com/doubleclick-advertisers/dtv2/overview
+  baseURL: https://dfareporting.googleapis.com
+  tags:
+  - User Profiles
+  properties:
+  - type: OpenAPI
+    url: openapi/google-campaign-manager-user-profiles-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-user-profile-schema.json
+  - type: JSONSchema
+    url: json-schema/google-campaign-manager-user-profile-list-schema.json
+x-enrichment:
+  date: '2026-11-12'
+  status: enriched
+  artifacts_added: 0
+  pass: local-v6
+x-parent: google
+x-relationship: product
